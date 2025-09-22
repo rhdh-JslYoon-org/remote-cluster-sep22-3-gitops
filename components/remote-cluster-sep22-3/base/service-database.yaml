@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    app.kubernetes.io/instance: remote-cluster-sep22-3-database
+    app.kubernetes.io/managed-by: kustomize
+    app.kubernetes.io/name: remote-cluster-sep22-3-database
+  name: remote-cluster-sep22-3-database
+spec:
+  ports:
+    - port: 8000
+      protocol: TCP
+      targetPort: 8000
+  selector:
+    app.kubernetes.io/instance: remote-cluster-sep22-3-database
